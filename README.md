@@ -80,3 +80,7 @@ For how the addon is put together internally (module responsibilities,
 sync/execute flow, the airflow/sizing solvers, the library type-selection
 system) see [`ARCHITECTURE.md`](ARCHITECTURE.md). Coding/testing rules for
 this repository are in [`CLAUDE.md`](CLAUDE.md).
+
+## Daily repository maintenance
+
+<!-- DAILY_MAINTENANCE_TIMESTAMP -->2026-12-16 09:14:29 IST<!-- /DAILY_MAINTENANCE_TIMESTAMP -->
